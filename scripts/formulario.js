@@ -87,7 +87,6 @@ function validarFoto(input) {
 
 function validarRut(input) {
     const rut= input.value.replace(/[\.-]/g, '').trim();
-    if (rut.length < 7 || rut.length > 9) return cambiarEstadoInput(input, false);
     const cuerpo = rut.slice(0, -1);
     const dv = rut.slice(-1).toUpperCase();
     if (!/^[0-9]+$/.test(cuerpo)) return cambiarEstadoInput(input, false);
